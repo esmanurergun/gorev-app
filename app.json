@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "seventhapp",
+    "name": "GörevApp",
     "slug": "seventhapp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,7 +20,7 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
@@ -35,8 +35,9 @@
       ]
     ],
     "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
-    }
+    "typedRoutes": true,
+    "reactCompiler": true,
+    "baseUrl": "/gorev-app"
+  }
   }
 }

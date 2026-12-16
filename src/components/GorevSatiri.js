@@ -1,5 +1,5 @@
 //Tek bir görevin ekranda nasıl görüneceğini belirler.
-import { View, Text, Pressable, StyleSheet } from "react-native";
+import { Pressable, StyleSheet, Text, View } from "react-native";
 
 // Listedeki TEK bir görevi çizer. Ne yapılacağını bilmez;
 // sadece "dokunuldu" / "sil'e basıldı" bilgisini üst bileşene iletir.
@@ -49,7 +49,7 @@ const styles = StyleSheet.create({
   kutuDolu: { backgroundColor: "#2E75B6" },
   tik: { color: "white", fontWeight: "bold" },
   baslik: { fontSize: 17, color: "#222", flexShrink: 1 },
-  ustuCizili: { textDecorationLine: "line-through", color: "#999" },
+  ustuCizili: { textDecorationLine: "line-through", color: "#5B6775" },
   sil: { fontSize: 20 },
 });
 
