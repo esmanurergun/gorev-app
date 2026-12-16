@@ -9,6 +9,11 @@
     <meta name="theme-color" content="#1F4E79" />
     <meta name="description" content="Görevleri listeleyen uygulama" />
     <link rel="apple-touch-icon" href="icon-192.png" />
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+      }
+    </script>
     <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
     <style id="expo-reset">
       /* These styles make the body full-height */
@@ -36,4 +41,7 @@
     <div id="root"></div>
   <script src="/gorev-app/_expo/static/js/web/__expo-metro-runtime-9f1a7b6acd20011e290bc79f0164ae37.js" defer></script><script src="/gorev-app/_expo/static/js/web/__common-75e72ea23e5f2888a63a5df880a4ab0c.js" defer></script><script src="/gorev-app/_expo/static/js/web/entry-43eb0370cee194a4b01368957dd46aeb.js" defer></script>
 </body>
+
+  
 </html>
+
